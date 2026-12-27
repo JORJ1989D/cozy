@@ -1,0 +1,46 @@
+<!doctype html>
+<!-- FOUR ISLANDS FLYING CLUB. Produced by Jack Orville Rose Jr. -->
+<html lang="en"><head><script src="../shared/cozy.js"></script><meta charset="utf-8"><script src="../shared/gamekit.js" data-game="four-islands-flying-club" data-look="cap:1.1"></script>
+<script src="../shared/rumble.js"></script>
+<script src="../shared/pop.js"></script><!-- speed-first --><script>/* the browser's own Math.hypot is about five times slower than this */(function(){var S=Math.sqrt,O=Math.hypot;Math.hypot=function(a,b,c){var n=arguments.length;return n===2?S(a*a+b*b):n===3?S(a*a+b*b+c*c):O.apply(Math,arguments)}})()</script><!-- /speed-first -->
+<!-- speed: made by speed/tune.mjs, do not edit by hand -->
+<link rel="preload" as="font" type="font/woff2" href="./assets/lime-TyVNdGFU.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./assets/jos600-BMzBchGq.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./assets/jos400-DjnSvFii.woff2" crossorigin>
+<link rel="preload" as="image" href="./tex/rock_a.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/rock_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/hull_a.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/hull_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/scrap_a.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/scrap_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/felt_a.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/felt_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/turf_a.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/turf_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/dirt_a.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/dirt_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/dope_a.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/dope_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/wall_a.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/wall_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/sea.webp" crossorigin fetchpriority="low">
+<link rel="prefetch" href="./land/ferry_h.bin">
+<link rel="preload" as="image" href="./land/ferry_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./land/ferry_m.webp" crossorigin fetchpriority="low">
+<style>#boot{transition-duration:.15s!important;transition-delay:0s!important}</style>
+<!-- /speed -->
+<title>Four Islands Flying Club</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="author" content="Produced by Jack Orville Rose Jr">
+<meta name="description" content="Four Islands Flying Club is a calm, realistic 3D flying game. A plush rabbit joins a scruffy flying club, earns her licences across four islands, and flies the Rim at sunrise. Seven aircraft with working cockpits, forty missions, free flight, keyboard, mouse, controller, flight stick and touch.">
+<link rel="icon" href="./icon.png">  <script type="module" crossorigin src="./assets/index-irhIWN4M.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CLksj_Po.css">
+</head>
+<body data-dev="keys"><canvas id="view" aria-label="Four Islands Flying Club game view"></canvas>
+<div id="hud" hidden><canvas id="radar" width="320" height="320"></canvas>
+<div id="chips"><div class="chip" id="cThr"><svg viewBox="0 0 24 24"><path d="M12 21V9M8 21h8"/><circle cx="12" cy="6" r="3"/></svg><b></b><small></small></div><div class="chip" id="cSpd"><svg viewBox="0 0 24 24"><path d="M3 17a9 9 0 1 1 18 0M12 17l5-6"/></svg><b></b><small></small></div><div class="chip" id="cAlt"><svg viewBox="0 0 24 24"><path d="M2 19 9 7l4 7 3-4 6 9zM18 3v5M16 5l2-2 2 2"/></svg><b></b><small></small></div><div class="chip" id="cFuel"><svg viewBox="0 0 24 24"><path d="M5 20V5h8v15zM5 11h8M13 9l4 2v6a2 2 0 0 0 4 0V9l-3-3"/></svg><b></b><small></small></div></div>
+<div id="obj"><span></span><i></i></div><div id="mark" hidden><i></i><b></b></div><div id="alert" hidden></div><div id="hint" hidden></div><div id="banner" hidden></div></div>
+<div id="touch" hidden></div>
+<div id="radio" hidden><div class="pic" id="pic"><canvas></canvas></div><p><b></b><span></span></p></div>
+<div id="screen"></div><div id="toast"></div><div id="bar2" hidden></div><div id="skip" hidden></div><div id="shut"></div><div id="boot"><div class="logo"><small>Four Islands</small>Flying Club</div><i><u id="bar"></u></i></div>
+<noscript>This game needs JavaScript.</noscript></body></html>

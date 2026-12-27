@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<!-- Glasshouse Bloom. Produced by Jack Orville Rose Jr -->
+<html lang="en"><head><script src="../shared/cozy.js"></script><meta charset="utf-8"><script src="../shared/gamekit.js" data-game="glasshouse-bloom" data-move="wasd" data-btn="Fire:Space" data-look="cap:1.1"></script>
+<script src="../shared/rumble.js"></script>
+<script src="../shared/pop.js" data-pop='{"plate":1}'></script><!-- speed-first --><script>/* the browser's own Math.hypot is about five times slower than this */(function(){var S=Math.sqrt,O=Math.hypot;Math.hypot=function(a,b,c){var n=arguments.length;return n===2?S(a*a+b*b):n===3?S(a*a+b*b+c*c):O.apply(Math,arguments)}})()</script><!-- /speed-first -->
+<!-- speed: made by speed/tune.mjs, do not edit by hand -->
+<link rel="preload" as="font" type="font/woff2" href="./assets/bungee-latin-400-normal-Dfnurram.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./assets/rubik-latin-500-normal-1os41rQk.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./assets/rubik-latin-600-normal-7iWW07_k.woff2" crossorigin>
+<link rel="prefetch" href="./models/otto.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/dot.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/quill.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/pruner.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/node.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/bramble.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/runner.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/head.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/tail.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/tape.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/beetle.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/lid.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/lantern.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/thistle.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/burr.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/puff.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/drill.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/snap.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/pitcher.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/moth.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/weevil.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/pod.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/bloom0.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/bloom1.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/bloom2.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/bloom3.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/bloom4.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/shrooms.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/lens.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/basket.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/valve.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/cloche.glb" fetchpriority="high">
+<link rel="prefetch" href="./models/weak.glb" fetchpriority="high">
+<link rel="preload" as="image" href="./tex/vine.webp" crossorigin fetchpriority="high">
+<link rel="preload" as="image" href="./tex/vine_n.webp" crossorigin fetchpriority="high">
+<link rel="preload" as="image" href="./tex/root.webp" crossorigin fetchpriority="high">
+<link rel="preload" as="image" href="./tex/root_n.webp" crossorigin fetchpriority="high">
+<link rel="prefetch" href="./env/bench_d.hdr">
+<link rel="preload" as="image" href="./plates/bench_d.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./plates/bench_dw.webp" crossorigin fetchpriority="low">
+<link rel="prefetch" href="./env/fern_d.hdr">
+<link rel="preload" as="image" href="./plates/fern_d.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./plates/fern_dw.webp" crossorigin fetchpriority="low">
+<style>#boot{transition-duration:.15s!important;transition-delay:0s!important}</style>
+<!-- /speed -->
+<title>Glasshouse Bloom</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="author" content="Produced by Jack Orville Rose Jr">
+<meta name="description" content="Fly a copper watering can over a greenhouse bench and wash back a vine that splits when you hit it.">
+<meta name="theme-color" content="#12342a">
+<link rel="icon" href="./icon.png">
+  <script type="module" crossorigin src="./assets/index-D_UEauQU.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D-QRZWhi.css">
+</head><body data-device="keys"><div id="stage"><canvas id="c"></canvas></div><div id="ui"></div>
+<div id="boot"><b>Glasshouse Bloom</b><i><s></s></i><span>Filling the can</span></div>
+</body></html>
