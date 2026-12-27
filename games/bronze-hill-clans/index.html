@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en"><head><script src="../shared/cozy.js"></script><meta charset="utf-8"><script src="../shared/gamekit.js" data-game="bronze-hill-clans" data-levels="open" data-look="cap:0.8"></script>
+<script src="../shared/rumble.js"></script>
+<script src="../shared/pop.js"></script><!-- speed-first --><script>/* the browser's own Math.hypot is about five times slower than this */(function(){var S=Math.sqrt,O=Math.hypot;Math.hypot=function(a,b,c){var n=arguments.length;return n===2?S(a*a+b*b):n===3?S(a*a+b*b+c*c):O.apply(Math,arguments)}})()</script><!-- /speed-first -->
+<!-- speed: made by speed/tune.mjs, do not edit by hand -->
+<link rel="modulepreload" href="./src/data.js">
+<link rel="modulepreload" href="./src/sim.js">
+<link rel="modulepreload" href="./src/ai.js">
+<link rel="modulepreload" href="./src/gfx.js">
+<link rel="modulepreload" href="./src/stage.js">
+<link rel="modulepreload" href="./src/audio.js">
+<link rel="modulepreload" href="./src/input.js">
+<link rel="modulepreload" href="./src/save.js">
+<link rel="modulepreload" href="./src/art.js">
+<link rel="modulepreload" href="./src/plush.js">
+<link rel="modulepreload" href="./src/world.js">
+<link rel="modulepreload" href="./vendor/three.module.js">
+<link rel="modulepreload" href="./vendor/GLTFLoader.js">
+<link rel="modulepreload" href="./vendor/meshopt_decoder.module.js">
+<link rel="modulepreload" href="./vendor/BufferGeometryUtils.js">
+<link rel="modulepreload" href="./src/detail.js">
+<link rel="modulepreload" href="./src/fx.js">
+<link rel="modulepreload" href="./vendor/three.core.js">
+<link rel="modulepreload" href="./vendor/SkeletonUtils.js">
+<link rel="preload" as="font" type="font/woff2" href="./fonts/cinzel-latin-800-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./fonts/alegreya-sans-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./fonts/alegreya-sans-latin-700-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="./fonts/alegreya-sans-latin-500-normal.woff2" crossorigin>
+<link rel="preload" as="image" href="./tex/knotted_pine_bark_c.webp" crossorigin fetchpriority="high">
+<link rel="preload" as="image" href="./tex/knotted_pine_bark_n.webp" crossorigin fetchpriority="high">
+<link rel="preload" as="image" href="./tex/lichen_rock_c.webp" crossorigin fetchpriority="high">
+<link rel="preload" as="image" href="./tex/lichen_rock_n.webp" crossorigin fetchpriority="high">
+<link rel="preload" as="image" href="./tex/fx_fire.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/fx_smoke.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/fx_splash.webp" crossorigin fetchpriority="low">
+<link rel="prefetch" href="./models/stones.bin">
+<link rel="preload" as="image" href="./tex/castle_wall_varriation_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/castle_wall_varriation_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/burned_ground_01_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/burned_ground_01_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/dark_rock_02_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/dark_rock_02_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/terrain_red_01_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/terrain_red_01_n.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/medieval_blocks_05_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/medieval_blocks_05_n.webp" crossorigin fetchpriority="low">
+<link rel="prefetch" href="./models/barrel.glb">
+<link rel="prefetch" href="./models/lantern.glb">
+<link rel="preload" as="image" href="./sky/evening_road_01.webp" crossorigin fetchpriority="low">
+<link rel="prefetch" href="./models/flora.json">
+<link rel="preload" as="image" href="./tex/trees_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/trees_a.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/flora_c.webp" crossorigin fetchpriority="low">
+<link rel="preload" as="image" href="./tex/flora_a.webp" crossorigin fetchpriority="low">
+<link rel="prefetch" href="./models/c_mouse.bin">
+<link rel="prefetch" href="./models/c_duck.bin">
+<link rel="prefetch" href="./models/c_frog.bin">
+<link rel="prefetch" href="./models/c_bear.bin">
+<link rel="preload" as="image" href="./sky/evening_road_01_e.webp" crossorigin fetchpriority="low">
+<link rel="prefetch" href="./models/hettie.bin">
+<link rel="prefetch" href="./models/bodkin.bin">
+<link rel="prefetch" href="./models/tansy.bin">
+<link rel="prefetch" href="./models/quill.bin">
+<link rel="prefetch" href="./models/bellows.bin">
+<style>#boot{transition-duration:.15s!important;transition-delay:0s!important}</style>
+<!-- /speed -->
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Bronze Hill Clans</title>
+<meta name="claude:search" content="Bronze Hill Clans, a realistic 3D party game for one to four players with plush animals. Four clans slide bronze shields around their corner castles and bounce a molten cannonball back at each other. Has 25 events in five places, a short story campaign, tournament, speed ladder, custom rules, unlocks and trophies, with keys, mouse, touch and controllers. Castle defence, paddle and brick breaker style.">
+<meta name="author" content="Produced by Jack Orville Rose Jr"><link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css">
+</head><body><canvas id="c"></canvas><div id="ui" aria-live="off"></div>
+<div id="boot"><h1>Bronze Hill Clans</h1><p id="bootp">Stoking the forge</p><div class="bar"><i id="bootb"></i></div></div>
+<script type="module" src="src/main.js"></script></body></html>
