@@ -1,0 +1,3 @@
+*.webp binary
+*.bin binary
+* -text
