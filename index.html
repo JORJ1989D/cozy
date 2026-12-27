@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cozy</title>
+<meta name="description" content="63 games with plush toys as characters. Every one plays with no internet.">
+<meta name="author" content="Produced by Jack Orville Rose Jr">
+<meta name="theme-color" content="#4b2f45">
+<link rel="icon" href="hub/art/icon-192.png"><link rel="apple-touch-icon" href="hub/art/icon-192.png"><link rel="manifest" href="hub/app.webmanifest">
+<link rel="preload" as="font" type="font/woff2" href="hub/fonts/gluten-800.woff2" crossorigin>
+<link rel="stylesheet" href="hub/style.css"></head>
+<body>
+<header class="valley">
+  <div class="patch title"><div class="in"><h1>Cozy</h1><p id="sub">plush games that play with no internet</p></div></div>
+  <nav class="patch menu" aria-label="Menu"><div class="in">
+    <button id="last" hidden></button>
+    <button id="any">Surprise me</button>
+    <button id="look" aria-pressed="true">Stitched look: on</button>
+    <button id="all">Save every game</button>
+    <button id="how">Playing offline</button>
+  </div></nav>
+  <p class="by">Produced by Jack Orville Rose Jr</p>
+</header>
+<main>
+  <div class="tools"><label class="find"><span>Find a game</span><input id="q" type="search" autocomplete="off"></label><div id="kinds" class="kinds" role="group" aria-label="Kinds of game"></div></div>
+  <p id="note" class="note" role="status" hidden></p>
+  <div id="grid" class="grid"></div>
+  <p id="none" class="none" hidden>No game matches. Clear the search or pick another kind.</p>
+</main>
+<dialog id="sheet" class="patch"><div class="in" id="body"></div></dialog>
+<noscript>Cozy needs JavaScript to show the games.</noscript>
+<script src="hub/app.js"></script>
+</body></html>

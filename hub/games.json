@@ -1,0 +1,2730 @@
+[
+{
+"id": "amber-orchard",
+"title": "Amber Orchard",
+"line": "Chew tunnels through living amber as a plush hawk moth, charge a seed and launch it at the machine heart inside.",
+"kinds": [
+"shoot",
+"arcade"
+],
+"size": 24821605,
+"v": "98db640669",
+"hero": "games/amber-orchard/art/hero.jpg",
+"shots": [
+"games/amber-orchard/art/shot1.jpg",
+"games/amber-orchard/art/shot2.jpg",
+"games/amber-orchard/art/shot3.jpg",
+"games/amber-orchard/art/shot4.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "amber-orchard-beta",
+"title": "Amber Orchard Beta",
+"line": "Chew tunnels through living amber as a plush hawk moth, in an orchard rebuilt in real 3D.",
+"kinds": [
+"shoot",
+"arcade"
+],
+"size": 42598914,
+"v": "78074223f7",
+"hero": "games/amber-orchard-beta/art/hero.jpg",
+"shots": [
+"games/amber-orchard-beta/art/shot1.jpg",
+"games/amber-orchard-beta/art/shot2.jpg",
+"games/amber-orchard-beta/art/shot3.jpg",
+"games/amber-orchard-beta/art/shot4.jpg",
+"games/amber-orchard-beta/art/shot5.jpg",
+"games/amber-orchard-beta/art/shot6.jpg"
+],
+"controls": [
+[
+"Fly",
+"Left stick",
+"Arrows or WASD"
+],
+[
+"Fire dust",
+"A",
+"Space"
+],
+[
+"Launch the seed",
+"X",
+"K"
+],
+[
+"Pause",
+"Menu",
+"Esc"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "amberdeep",
+"title": "Amberdeep",
+"line": "Tunnel through clay, bone and glowing amber as a plush badger, and drop stones on blind plush moles that hunt by sound, in 35 mazes.",
+"kinds": [
+"arcade"
+],
+"size": 22180721,
+"v": "19585a9a47",
+"hero": "games/amberdeep/art/hero.jpg",
+"shots": [
+"games/amberdeep/art/shot1.jpg",
+"games/amberdeep/art/shot2.jpg",
+"games/amberdeep/art/shot3.jpg",
+"games/amberdeep/art/shot4.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "amberdeep-beta",
+"title": "Amberdeep Beta",
+"line": "Tunnel through clay, bone and glowing amber as a plush badger, with new light and a new lantern-band soundtrack.",
+"kinds": [
+"arcade"
+],
+"size": 37411294,
+"v": "e81689bb49",
+"hero": "games/amberdeep-beta/art/hero.jpg",
+"shots": [
+"games/amberdeep-beta/art/shot1.jpg",
+"games/amberdeep-beta/art/shot2.jpg",
+"games/amberdeep-beta/art/shot3.jpg",
+"games/amberdeep-beta/art/shot4.jpg",
+"games/amberdeep-beta/art/shot5.jpg",
+"games/amberdeep-beta/art/shot6.jpg"
+],
+"controls": [
+[
+"Walk and dig",
+"Left stick",
+"Arrows or WASD"
+],
+[
+"Pump or thump",
+"A",
+"Space"
+],
+[
+"Restart the maze",
+"",
+"R"
+],
+[
+"Pause",
+"Menu",
+"Esc"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "aurora-hauler",
+"title": "Aurora Hauler",
+"line": "Jump craters and shoot ahead and up in an ice rover with a plush crew: 26 checkpoints, five giant machines and a harder second run.",
+"kinds": [
+"shoot",
+"two"
+],
+"size": 56264901,
+"v": "cb82bae5fa",
+"hero": "games/aurora-hauler/art/hero.jpg",
+"shots": [
+"games/aurora-hauler/art/shot1.jpg",
+"games/aurora-hauler/art/shot2.jpg",
+"games/aurora-hauler/art/shot3.jpg",
+"games/aurora-hauler/art/shot4.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "bronze-hill-clans",
+"title": "Bronze Hill Clans",
+"line": "Bounce a molten cannonball off bronze shields as one of four plush hill clans, in 25 events, a story and matches for up to four.",
+"kinds": [
+"arcade",
+"two"
+],
+"size": 34134561,
+"v": "e0a9abbbce",
+"hero": "games/bronze-hill-clans/art/hero.jpg",
+"shots": [
+"games/bronze-hill-clans/art/shot1.jpg",
+"games/bronze-hill-clans/art/shot2.jpg",
+"games/bronze-hill-clans/art/shot3.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "cathedral-of-light",
+"title": "Cathedral of Light",
+"line": "Break a sealed cathedral of tinted glass with a steel ball as a plush wren, across 100 windows in five realistic 3D places.",
+"kinds": [
+"arcade",
+"two"
+],
+"size": 37585346,
+"v": "cb41f8ccc0",
+"hero": "games/cathedral-of-light/art/hero.jpg",
+"shots": [
+"games/cathedral-of-light/art/shot1.jpg",
+"games/cathedral-of-light/art/shot2.jpg",
+"games/cathedral-of-light/art/shot3.jpg",
+"games/cathedral-of-light/art/shot4.jpg",
+"games/cathedral-of-light/art/shot5.jpg",
+"games/cathedral-of-light/art/shot6.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "crumpet-squadron",
+"title": "Crumpet Squadron",
+"line": "A comic flying war over a slice of strudel, fought entirely by plush toys.",
+"kinds": [
+"shoot",
+"drive"
+],
+"size": 31943499,
+"v": "7c011967e6",
+"hero": "games/crumpet-squadron/art/hero.jpg",
+"shots": [
+"games/crumpet-squadron/art/shot1.jpg",
+"games/crumpet-squadron/art/shot2.jpg",
+"games/crumpet-squadron/art/shot3.jpg",
+"games/crumpet-squadron/art/shot4.jpg",
+"games/crumpet-squadron/art/shot5.jpg",
+"games/crumpet-squadron/art/shot6.jpg"
+],
+"controls": [
+[
+"Climb, dive",
+"D-pad up and down",
+"Up and Down, or W and S"
+],
+[
+"Faster, or turn round",
+"D-pad left and right",
+"Left and Right, or A and D"
+],
+[
+"Steer straight to a direction",
+"Left stick",
+"Mouse, if picked in Options"
+],
+[
+"Guns",
+"A or RT",
+"Space"
+],
+[
+"Bomb",
+"X or B",
+"Enter or B"
+],
+[
+"Slow down",
+"LT",
+"Shift"
+],
+[
+"Finish here, once orders are done",
+"View",
+"H"
+],
+[
+"1994 look",
+"Y",
+"V"
+],
+[
+"Pause",
+"Start",
+"Esc or P"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "crumpet-squadron-beta",
+"title": "Crumpet Squadron Beta",
+"line": "The remade flying war over a slice of strudel, with new light, new menus and a brass band.",
+"kinds": [
+"shoot",
+"drive"
+],
+"size": 38580695,
+"v": "6f1a4c006f",
+"hero": "games/crumpet-squadron-beta/art/hero.jpg",
+"shots": [
+"games/crumpet-squadron-beta/art/shot1.jpg",
+"games/crumpet-squadron-beta/art/shot2.jpg",
+"games/crumpet-squadron-beta/art/shot3.jpg",
+"games/crumpet-squadron-beta/art/shot4.jpg",
+"games/crumpet-squadron-beta/art/shot5.jpg",
+"games/crumpet-squadron-beta/art/shot6.jpg"
+],
+"controls": [
+[
+"Climb, dive",
+"D-pad up and down",
+"Up and Down, or W and S"
+],
+[
+"Faster, or turn round",
+"D-pad left and right",
+"Left and Right, or A and D"
+],
+[
+"Steer straight to a direction",
+"Left stick",
+"Mouse, if picked in Options"
+],
+[
+"Guns",
+"A or RT",
+"Space"
+],
+[
+"Bomb",
+"X or B",
+"Enter or B"
+],
+[
+"Slow down",
+"LT",
+"Shift"
+],
+[
+"Finish here, once orders are done",
+"View",
+"H"
+],
+[
+"1994 look",
+"Y",
+"V"
+],
+[
+"Pause",
+"Start",
+"Esc or P"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "dead-mile-beta",
+"title": "Dead Mile Beta",
+"line": "Outrun a horde of stuffed toys through 58 zones, as a plush fox, bear, rabbit or raccoon.",
+"kinds": [
+"shoot"
+],
+"size": 23327910,
+"v": "a2d37eec35",
+"hero": "games/dead-mile-beta/art/hero.jpg",
+"shots": [
+"games/dead-mile-beta/art/shot1.jpg",
+"games/dead-mile-beta/art/shot2.jpg",
+"games/dead-mile-beta/art/shot3.jpg",
+"games/dead-mile-beta/art/shot4.jpg",
+"games/dead-mile-beta/art/shot5.jpg",
+"games/dead-mile-beta/art/shot6.jpg"
+],
+"controls": [
+[
+"Change lane, turn",
+"Left stick or D-pad",
+"Left / Right or A / D"
+],
+[
+"Jump",
+"A",
+"Up, W or Space"
+],
+[
+"Slide",
+"B",
+"Down or S"
+],
+[
+"Shoot",
+"RB or RT",
+"F or click"
+],
+[
+"Adrenaline",
+"X or LT",
+"E or Shift"
+],
+[
+"Look back",
+"Y or LB",
+"Q"
+],
+[
+"Pause",
+"Start",
+"Esc"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "domes-of-coral",
+"title": "Domes of Coral",
+"line": "Three guns, seven glass domes and a fleet of trawlers. Every light you lose stays dark until you win it back.",
+"kinds": [
+"shoot",
+"arcade"
+],
+"size": 79373758,
+"v": "e985e48856",
+"hero": "games/domes-of-coral/art/hero.jpg",
+"shots": [
+"games/domes-of-coral/art/shot1.jpg",
+"games/domes-of-coral/art/shot2.jpg",
+"games/domes-of-coral/art/shot3.jpg",
+"games/domes-of-coral/art/shot4.jpg"
+],
+"controls": [
+[
+"Left gun",
+"X",
+"J"
+],
+[
+"Center gun",
+"Y",
+"K"
+],
+[
+"Right gun",
+"B",
+"L"
+],
+[
+"Lean the lines",
+"Left stick",
+"A D"
+],
+[
+"Aim and fire",
+"Right stick, RT",
+"Mouse"
+],
+[
+"Call the whale",
+"A",
+"Space"
+],
+[
+"Pause",
+"Menu",
+"Esc"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "farm-beta",
+"title": "Farm Beta",
+"line": "The weedy farm at the end of the lane again, with five picture levels from Quick to 4K Ultra and a whistle that turns the neighbours and the valley to plush.",
+"kinds": [
+"farm",
+"story"
+],
+"size": 343624386,
+"v": "d5d9f1dc0e",
+"hero": "games/farm-beta/art/hero.jpg",
+"shots": [
+"games/farm-beta/art/shot1.jpg",
+"games/farm-beta/art/shot2.jpg",
+"games/farm-beta/art/shot3.jpg",
+"games/farm-beta/art/shot4.jpg",
+"games/farm-beta/art/shot5.jpg",
+"games/farm-beta/art/shot6.jpg"
+],
+"controls": [
+[
+"Move",
+"Left stick or D-pad",
+"W A S D or arrows"
+],
+[
+"Use what you are holding",
+"A",
+"Space, Z or click"
+],
+[
+"Talk, pick, open, go in",
+"B or X",
+"E, X or Enter"
+],
+[
+"Choose from the belt",
+"LB and RB",
+"1 to 0, Q and R, or the wheel"
+],
+[
+"Eat what you are holding",
+"",
+"F"
+],
+[
+"Jump",
+"LT or RT",
+"Shift or J"
+],
+[
+"Pause",
+"Start",
+"Esc or P"
+],
+[
+"Open the bag",
+"Y",
+"M or Tab"
+]
+],
+"switch": true,
+"also": [
+"post-beta"
+]
+},
+{
+"id": "foundry-nine",
+"title": "Foundry Nine",
+"line": "Run and shoot out of an abandoned foundry as a plush red panda, and dare to stay one second longer while the inspection sphere rolls in: five places, five bosses, two players.",
+"kinds": [
+"shoot",
+"arcade",
+"two"
+],
+"size": 33042468,
+"v": "fded0e1a22",
+"hero": "games/foundry-nine/art/hero.jpg",
+"shots": [
+"games/foundry-nine/art/shot1.jpg",
+"games/foundry-nine/art/shot2.jpg",
+"games/foundry-nine/art/shot3.jpg",
+"games/foundry-nine/art/shot4.jpg",
+"games/foundry-nine/art/shot5.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "four-islands-flying-club",
+"title": "Four Islands Flying Club",
+"line": "Join a scruffy flying club as a plush rabbit: seven aircraft with working cockpits, forty flights, and a Rim to fly at sunrise.",
+"kinds": [
+"drive"
+],
+"size": 49473792,
+"v": "7b6addc491",
+"hero": "games/four-islands-flying-club/art/hero.jpg",
+"shots": [
+"games/four-islands-flying-club/art/shot1.jpg",
+"games/four-islands-flying-club/art/shot2.jpg",
+"games/four-islands-flying-club/art/shot3.jpg",
+"games/four-islands-flying-club/art/shot4.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "glasshouse-bloom",
+"title": "Glasshouse Bloom",
+"line": "Fly a watering can with Otto the plush mole, and split a giant living vine before it eats the prize mushrooms: five glasshouses, five bosses and 100 seed trays.",
+"kinds": [
+"shoot",
+"arcade"
+],
+"size": 69136989,
+"v": "cec7adafd9",
+"hero": "games/glasshouse-bloom/art/hero.jpg",
+"shots": [
+"games/glasshouse-bloom/art/shot1.jpg",
+"games/glasshouse-bloom/art/shot2.jpg",
+"games/glasshouse-bloom/art/shot3.jpg",
+"games/glasshouse-bloom/art/shot4.jpg",
+"games/glasshouse-bloom/art/shot5.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "goose-gate",
+"title": "Goose Gate",
+"line": "Race a rival plush goose back and forth across ten lanes of traffic, shove her into the road, and turn it gold with a near miss.",
+"kinds": [
+"arcade",
+"two"
+],
+"size": 54110571,
+"v": "db2e3db79f",
+"hero": "games/goose-gate/art/hero.jpg",
+"shots": [
+"games/goose-gate/art/shot1.jpg",
+"games/goose-gate/art/shot2.jpg",
+"games/goose-gate/art/shot3.jpg",
+"games/goose-gate/art/shot4.jpg"
+],
+"controls": [
+[
+"Hop",
+"D-pad or left stick",
+"Arrows or W A S D"
+],
+[
+"Hop straight on",
+"A",
+"Space"
+],
+[
+"Start again",
+"Y",
+"R"
+],
+[
+"Pause",
+"Menu",
+"Esc"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "gorge-nurse",
+"title": "Gorge Nurse",
+"line": "Swing, swim and dodge across a flooded gorge as a plush bushbaby nurse with medicine to deliver. An early build: 25 levels and five giant patients.",
+"kinds": [
+"jump"
+],
+"size": 66938310,
+"v": "22a7f2eccf",
+"hero": "games/gorge-nurse/art/hero.jpg",
+"shots": [
+"games/gorge-nurse/art/shot1.jpg",
+"games/gorge-nurse/art/shot2.jpg",
+"games/gorge-nurse/art/shot3.jpg",
+"games/gorge-nurse/art/shot4.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "harbor-battery",
+"title": "Harbor Battery",
+"line": "Defend a stormy harbor as a plush otter gunner through 40 waves and ten giant sea machines, plus 128 rule-bending drills.",
+"kinds": [
+"shoot"
+],
+"size": 93842553,
+"v": "5da2205200",
+"hero": "games/harbor-battery/art/hero.jpg",
+"shots": [
+"games/harbor-battery/art/shot1.jpg",
+"games/harbor-battery/art/shot2.jpg",
+"games/harbor-battery/art/shot3.jpg",
+"games/harbor-battery/art/shot4.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "heron-knights",
+"title": "Heron Knights",
+"line": "Duel storm riders on a giant plush heron over a sea of lava. Flap on the beat and get higher to win: 40 waves and ten bosses.",
+"kinds": [
+"arcade",
+"drive",
+"two"
+],
+"size": 66181393,
+"v": "491b63a6ca",
+"hero": "games/heron-knights/art/hero.jpg",
+"shots": [
+"games/heron-knights/art/shot1.jpg",
+"games/heron-knights/art/shot2.jpg",
+"games/heron-knights/art/shot3.jpg",
+"games/heron-knights/art/shot4.jpg",
+"games/heron-knights/art/shot5.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "icebreaker-drift",
+"title": "Icebreaker Drift",
+"line": "Drift with real inertia through a shattered ice moon as a plush otter, cutting rocks along your shots in five places with five bosses.",
+"kinds": [
+"shoot",
+"arcade"
+],
+"size": 37867950,
+"v": "28e9465510",
+"hero": "games/icebreaker-drift/art/hero.jpg",
+"shots": [
+"games/icebreaker-drift/art/shot1.jpg",
+"games/icebreaker-drift/art/shot2.jpg",
+"games/icebreaker-drift/art/shot3.jpg",
+"games/icebreaker-drift/art/shot4.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "ironbeam-rescue",
+"title": "Ironbeam Rescue",
+"line": "Climb a rain-soaked 1930s skyscraper as a plush fox riveter, dodge a runaway crane, and free your crew in 30 levels.",
+"kinds": [
+"arcade",
+"jump"
+],
+"size": 49456520,
+"v": "e284b0cc88",
+"hero": "games/ironbeam-rescue/art/hero.jpg",
+"shots": [
+"games/ironbeam-rescue/art/shot1.jpg",
+"games/ironbeam-rescue/art/shot2.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "last-ferry-signal",
+"title": "Last Ferry Signal",
+"line": "Hide a plush otter from badger wardens, mend a dead beacon and turn the last ferry back, with someone's lunch at stake.",
+"kinds": [
+"story"
+],
+"size": 41564583,
+"v": "cb02dac6e3",
+"hero": "games/last-ferry-signal/art/hero.jpg",
+"shots": [
+"games/last-ferry-signal/art/shot1.jpg",
+"games/last-ferry-signal/art/shot2.jpg",
+"games/last-ferry-signal/art/shot3.jpg",
+"games/last-ferry-signal/art/shot4.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "liberty-95-4k",
+"title": "Liberty ’95: October",
+"line": "Charleston, West Virginia, in the last week of October 1995, and twenty-five jobs you should not take.",
+"kinds": [
+"drive"
+],
+"size": 67199200,
+"v": "c0b3a41c50",
+"hero": "games/liberty-95-4k/art/hero.jpg",
+"shots": [
+"games/liberty-95-4k/art/shot1.jpg",
+"games/liberty-95-4k/art/shot2.jpg",
+"games/liberty-95-4k/art/shot3.jpg",
+"games/liberty-95-4k/art/shot4.jpg",
+"games/liberty-95-4k/art/shot5.jpg",
+"games/liberty-95-4k/art/shot6.jpg"
+],
+"controls": [
+[
+"Drive or walk",
+"Left stick",
+"WASD or arrows"
+],
+[
+"Handbrake, or run",
+"RB, held",
+"Shift, held"
+],
+[
+"Get in or out of any car",
+"X",
+"E"
+],
+[
+"Talk to people",
+"A",
+"Space"
+],
+[
+"Change the camera",
+"",
+"C"
+],
+[
+"Picture settings",
+"",
+"F2"
+]
+],
+"switch": true,
+"also": []
+},
+{
+"id": "liberty-95-4k-beta",
+"title": "Liberty ’95: October Beta",
+"line": "Charleston in the last week of October 1995, and everyone in it is a stuffed animal.",
+"kinds": [
+"drive"
+],
+"size": 67946198,
+"v": "0a33cce4ac",
+"hero": "games/liberty-95-4k-beta/art/hero.jpg",
+"shots": [
+"games/liberty-95-4k-beta/art/shot1.jpg",
+"games/liberty-95-4k-beta/art/shot2.jpg",
+"games/liberty-95-4k-beta/art/shot3.jpg",
+"games/liberty-95-4k-beta/art/shot4.jpg",
+"games/liberty-95-4k-beta/art/shot5.jpg",
+"games/liberty-95-4k-beta/art/shot6.jpg"
+],
+"controls": [
+[
+"Drive or walk",
+"Left stick",
+"WASD or arrows"
+],
+[
+"Handbrake, or run",
+"RB, held",
+"Shift, held"
+],
+[
+"Get in or out of any car",
+"X",
+"E"
+],
+[
+"Talk to people",
+"A",
+"Space"
+],
+[
+"Change the camera",
+"",
+"C"
+],
+[
+"Picture settings",
+"",
+"F2"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "liberty-95-remastered",
+"title": "Liberty ’95 Remastered",
+"line": "Liberty ’95 in realistic 3D: a West Virginia river town in the fall, and twenty-five favors.",
+"kinds": [
+"drive"
+],
+"size": 57336383,
+"v": "3d78d48109",
+"hero": "games/liberty-95-remastered/art/hero.jpg",
+"shots": [
+"games/liberty-95-remastered/art/shot1.jpg",
+"games/liberty-95-remastered/art/shot2.jpg",
+"games/liberty-95-remastered/art/shot3.jpg",
+"games/liberty-95-remastered/art/shot4.jpg",
+"games/liberty-95-remastered/art/shot5.jpg"
+],
+"controls": [
+[
+"Drive or walk",
+"Left stick",
+"WASD or arrows"
+],
+[
+"Gas and brake",
+"RT and LT",
+"W and S"
+],
+[
+"Handbrake, or run",
+"B or RB, held",
+"Shift, held"
+],
+[
+"Get in or out of any car",
+"Y, or A on foot",
+"E"
+],
+[
+"Talk to people",
+"X",
+"Space"
+],
+[
+"Horn",
+"",
+"H"
+],
+[
+"Look round",
+"Right stick",
+"Drag the picture"
+],
+[
+"Change the camera",
+"R3",
+"V"
+],
+[
+"Pause",
+"Start",
+"P"
+]
+],
+"switch": true,
+"also": []
+},
+{
+"id": "liberty-95-remastered-beta",
+"title": "Liberty ’95 Remastered Beta",
+"line": "Liberty ’95 in 3D with a city full of stuffed animals, and twenty-five favors.",
+"kinds": [
+"drive"
+],
+"size": 58102770,
+"v": "06d875c42e",
+"hero": "games/liberty-95-remastered-beta/art/hero.jpg",
+"shots": [
+"games/liberty-95-remastered-beta/art/shot1.jpg",
+"games/liberty-95-remastered-beta/art/shot2.jpg",
+"games/liberty-95-remastered-beta/art/shot3.jpg",
+"games/liberty-95-remastered-beta/art/shot4.jpg",
+"games/liberty-95-remastered-beta/art/shot5.jpg"
+],
+"controls": [
+[
+"Drive or walk",
+"Left stick",
+"WASD or arrows"
+],
+[
+"Gas and brake",
+"RT and LT",
+"W and S"
+],
+[
+"Handbrake, or run",
+"B or RB, held",
+"Shift, held"
+],
+[
+"Get in or out of any car",
+"Y, or A on foot",
+"E"
+],
+[
+"Talk to people",
+"X",
+"Space"
+],
+[
+"Horn",
+"",
+"H"
+],
+[
+"Look round",
+"Right stick",
+"Drag the picture"
+],
+[
+"Change the camera",
+"R3",
+"V"
+],
+[
+"Pause",
+"Start",
+"P"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "lightning-rod",
+"title": "Lightning Rod",
+"line": "Fly a plush otter's little airship and lean the rod under it to land long slanted bolts on rogue weather towers: five places, ten bosses, endless, boss rush, score attack and two players.",
+"kinds": [
+"shoot",
+"arcade",
+"drive"
+],
+"size": 24090716,
+"v": "1681d7b1b0",
+"hero": "games/lightning-rod/art/hero.jpg",
+"shots": [
+"games/lightning-rod/art/shot1.jpg",
+"games/lightning-rod/art/shot2.jpg",
+"games/lightning-rod/art/shot3.jpg",
+"games/lightning-rod/art/shot4.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "lock-and-barrel",
+"title": "Lock and Barrel",
+"line": "Flip crabs by bumping the floor and kick them down the line as a plush badger or hare, in 36 levels with a rival who steals your lunch",
+"kinds": [
+"arcade",
+"jump",
+"two"
+],
+"size": 92593895,
+"v": "7505aa642a",
+"hero": "games/lock-and-barrel/art/hero.jpg",
+"shots": [
+"games/lock-and-barrel/art/shot1.jpg",
+"games/lock-and-barrel/art/shot2.jpg",
+"games/lock-and-barrel/art/shot3.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "loose-threads-beta",
+"title": "Loose Threads Beta",
+"line": "Four plush friends punch their way across town to stop it coming unstitched.",
+"kinds": [
+"arcade",
+"fight",
+"two"
+],
+"size": 21845643,
+"v": "e16a9a2c88",
+"hero": "games/loose-threads-beta/art/hero.jpg",
+"shots": [
+"games/loose-threads-beta/art/shot1.jpg",
+"games/loose-threads-beta/art/shot2.jpg",
+"games/loose-threads-beta/art/shot3.jpg",
+"games/loose-threads-beta/art/shot4.jpg",
+"games/loose-threads-beta/art/shot5.jpg",
+"games/loose-threads-beta/art/shot6.jpg"
+],
+"controls": [
+[
+"Walk",
+"Left stick",
+"WASD"
+],
+[
+"Punch / use",
+"X",
+"J"
+],
+[
+"Kick / throw",
+"B",
+"K"
+],
+[
+"Jump",
+"A",
+"Space"
+],
+[
+"Grab / drop",
+"Y",
+"L"
+],
+[
+"Spin attack",
+"RB",
+"I"
+],
+[
+"Pause",
+"Start",
+"Esc"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "millrace",
+"title": "Millrace",
+"line": "Explore five workshops, solve science puzzles, build a machine for each season and race a stoat through one valley.",
+"kinds": [
+"drive",
+"story"
+],
+"size": 82259878,
+"v": "186b4de21b",
+"hero": "games/millrace/art/hero.jpg",
+"shots": [
+"games/millrace/art/shot1.jpg",
+"games/millrace/art/shot2.jpg",
+"games/millrace/art/shot3.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "monsoon-orchid",
+"title": "Monsoon Orchid",
+"line": "Race a monsoon through 255 screens of cloud forest as a plush red panda botanist, with five giant bosses.",
+"kinds": [
+"jump"
+],
+"size": 118790674,
+"v": "f1f275bddb",
+"hero": "games/monsoon-orchid/art/hero.jpg",
+"shots": [
+"games/monsoon-orchid/art/shot1.jpg",
+"games/monsoon-orchid/art/shot2.jpg",
+"games/monsoon-orchid/art/shot3.jpg",
+"games/monsoon-orchid/art/shot4.jpg",
+"games/monsoon-orchid/art/shot5.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "mothglass",
+"title": "Mothglass",
+"line": "Roll a plush fox's lamp cart along the rail and shoot stained-glass moths that split in two and dive to the beat: five frozen places, ten bosses, endless, boss rush, score attack and two players.",
+"kinds": [
+"shoot",
+"arcade"
+],
+"size": 64350115,
+"v": "f5929d00f8",
+"hero": "games/mothglass/art/hero.jpg",
+"shots": [
+"games/mothglass/art/shot1.jpg",
+"games/mothglass/art/shot2.jpg",
+"games/mothglass/art/shot3.jpg",
+"games/mothglass/art/shot4.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "neon-borough-4k",
+"title": "Neon Borough: After Dark",
+"line": "Baybell City in the rain: one pigeon, forty neighborhoods and no sign of morning.",
+"kinds": [
+"drive"
+],
+"size": 65401985,
+"v": "a43efe3ad9",
+"hero": "games/neon-borough-4k/art/hero.jpg",
+"shots": [
+"games/neon-borough-4k/art/shot1.jpg",
+"games/neon-borough-4k/art/shot2.jpg",
+"games/neon-borough-4k/art/shot3.jpg",
+"games/neon-borough-4k/art/shot4.jpg",
+"games/neon-borough-4k/art/shot5.jpg",
+"games/neon-borough-4k/art/shot6.jpg"
+],
+"controls": [
+[
+"Drive or walk",
+"Left stick",
+"WASD or arrows"
+],
+[
+"Handbrake, or run",
+"RB, held",
+"Shift, held"
+],
+[
+"Get in or out of any car, talk",
+"A or X",
+"E or Space"
+],
+[
+"City board",
+"",
+"J"
+],
+[
+"Another tip",
+"",
+"H"
+],
+[
+"Change the camera",
+"",
+"C"
+],
+[
+"Pause",
+"B",
+"P or Esc"
+],
+[
+"Picture settings",
+"",
+"F2"
+]
+],
+"switch": true,
+"also": []
+},
+{
+"id": "neon-borough-4k-beta",
+"title": "Neon Borough: After Dark Beta",
+"line": "Baybell City in the rain, in snow and in neon, with a city full of stuffed animals.",
+"kinds": [
+"drive"
+],
+"size": 65831194,
+"v": "13f4076394",
+"hero": "games/neon-borough-4k-beta/art/hero.jpg",
+"shots": [
+"games/neon-borough-4k-beta/art/shot1.jpg",
+"games/neon-borough-4k-beta/art/shot2.jpg",
+"games/neon-borough-4k-beta/art/shot3.jpg",
+"games/neon-borough-4k-beta/art/shot4.jpg",
+"games/neon-borough-4k-beta/art/shot5.jpg",
+"games/neon-borough-4k-beta/art/shot6.jpg"
+],
+"controls": [
+[
+"Drive or walk",
+"Left stick",
+"WASD or arrows"
+],
+[
+"Handbrake, or run",
+"RB, held",
+"Shift, held"
+],
+[
+"Get in or out of any car, talk",
+"A or X",
+"E or Space"
+],
+[
+"City board",
+"",
+"J"
+],
+[
+"Another tip",
+"",
+"H"
+],
+[
+"Change the camera",
+"",
+"C"
+],
+[
+"Pause",
+"B",
+"P or Esc"
+],
+[
+"Picture settings",
+"",
+"F2"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "neon-borough-remastered",
+"title": "Neon Borough Remastered",
+"line": "Neon Borough in realistic 3D: one pigeon, a borrowed car and forty neighborhoods after dark.",
+"kinds": [
+"drive"
+],
+"size": 82248573,
+"v": "40e1199f86",
+"hero": "games/neon-borough-remastered/art/hero.jpg",
+"shots": [
+"games/neon-borough-remastered/art/shot1.jpg",
+"games/neon-borough-remastered/art/shot2.jpg",
+"games/neon-borough-remastered/art/shot3.jpg",
+"games/neon-borough-remastered/art/shot4.jpg",
+"games/neon-borough-remastered/art/shot5.jpg",
+"games/neon-borough-remastered/art/shot6.jpg"
+],
+"controls": [
+[
+"Drive or walk",
+"Left stick",
+"WASD or arrows"
+],
+[
+"Gas and brake",
+"RT and LT",
+"W and S"
+],
+[
+"Handbrake, or run",
+"B or RB, held",
+"Shift, held"
+],
+[
+"Get in or out of any car, talk",
+"Y, or A on foot",
+"E or Space"
+],
+[
+"Look round",
+"Right stick",
+"Drag the picture"
+],
+[
+"City board",
+"LB",
+"J"
+],
+[
+"Change the camera",
+"R3",
+"V"
+],
+[
+"Pause",
+"Start",
+"P"
+]
+],
+"switch": true,
+"also": []
+},
+{
+"id": "neon-borough-remastered-beta",
+"title": "Neon Borough Remastered Beta",
+"line": "One plush pigeon, a borrowed car and forty neighborhoods of stuffed animals after dark.",
+"kinds": [
+"drive"
+],
+"size": 82771148,
+"v": "185d77fdb3",
+"hero": "games/neon-borough-remastered-beta/art/hero.jpg",
+"shots": [
+"games/neon-borough-remastered-beta/art/shot1.jpg",
+"games/neon-borough-remastered-beta/art/shot2.jpg",
+"games/neon-borough-remastered-beta/art/shot3.jpg",
+"games/neon-borough-remastered-beta/art/shot4.jpg",
+"games/neon-borough-remastered-beta/art/shot5.jpg",
+"games/neon-borough-remastered-beta/art/shot6.jpg"
+],
+"controls": [
+[
+"Drive or walk",
+"Left stick",
+"WASD or arrows"
+],
+[
+"Gas and brake",
+"RT and LT",
+"W and S"
+],
+[
+"Handbrake, or run",
+"B or RB, held",
+"Shift, held"
+],
+[
+"Get in or out of any car, talk",
+"Y, or A on foot",
+"E or Space"
+],
+[
+"Look round",
+"Right stick",
+"Drag the picture"
+],
+[
+"City board",
+"LB",
+"J"
+],
+[
+"Change the camera",
+"R3",
+"V"
+],
+[
+"Pause",
+"Start",
+"P"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "one-headlight-pass",
+"title": "One Headlight Pass",
+"line": "Drive a foggy mountain pass by one headlight and glowing posts, as a plush badger with medicine to deliver. 15 roads, 6 rivals.",
+"kinds": [
+"drive"
+],
+"size": 78697039,
+"v": "34d592077e",
+"hero": "games/one-headlight-pass/art/hero.jpg",
+"shots": [
+"games/one-headlight-pass/art/shot1.jpg",
+"games/one-headlight-pass/art/shot2.jpg",
+"games/one-headlight-pass/art/shot3.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "plush-bedlam-99",
+"title": "Plush Bedlam '99",
+"line": "Late-1990s wrestling where everyone is a stuffed animal: 192 soft toys, 31 giants, and stuffing everywhere.",
+"kinds": [
+"fight",
+"two"
+],
+"size": 10070386,
+"v": "bac84750c2",
+"hero": "games/plush-bedlam-99/art/hero.jpg",
+"shots": [
+"games/plush-bedlam-99/art/shot1.jpg",
+"games/plush-bedlam-99/art/shot2.jpg",
+"games/plush-bedlam-99/art/shot3.jpg",
+"games/plush-bedlam-99/art/shot4.jpg",
+"games/plush-bedlam-99/art/shot5.jpg"
+],
+"controls": [
+[
+"Move, run",
+"Left stick or D-pad, R1 or R2",
+"W A S D, Shift"
+],
+[
+"Strike",
+"X",
+"J"
+],
+[
+"Grapple, throw a weapon",
+"B",
+"K"
+],
+[
+"Counter",
+"Y",
+"L"
+],
+[
+"Pin, climb, pick up a weapon",
+"A",
+"I"
+],
+[
+"Finisher, or Overkill at three marks",
+"L1",
+"Space"
+],
+[
+"Taunt, with a direction for more",
+"Select",
+"U or O"
+],
+[
+"Pause",
+"Start",
+"Esc"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "plush-bedlam-beta",
+"title": "Plush Bedlam '99 Beta",
+"line": "The plush wrestling game, reworked: stuffed animals with solid, squashy bodies, and a new lock-up for every grapple.",
+"kinds": [
+"fight",
+"two"
+],
+"size": 9566332,
+"v": "3ff14268b7",
+"hero": "games/plush-bedlam-beta/art/hero.jpg",
+"shots": [
+"games/plush-bedlam-beta/art/shot1.jpg",
+"games/plush-bedlam-beta/art/shot2.jpg",
+"games/plush-bedlam-beta/art/shot4.jpg",
+"games/plush-bedlam-beta/art/shot5.jpg"
+],
+"controls": [
+[
+"Move, run",
+"Left stick or D-pad, R1 or R2",
+"W A S D, Shift"
+],
+[
+"Strike",
+"X",
+"J"
+],
+[
+"Lock up, throw a weapon",
+"B",
+"K"
+],
+[
+"In a lock-up: throw",
+"Stick, then B",
+"W A S D, then K"
+],
+[
+"In a lock-up: knee, whip, let go",
+"X, A, Y",
+"J, I, L"
+],
+[
+"Counter",
+"Y",
+"L"
+],
+[
+"Pin, climb, pick up a weapon",
+"A",
+"I"
+],
+[
+"Finisher, or Overkill at three marks",
+"L1",
+"Space"
+],
+[
+"Taunt, with a direction for more",
+"Select",
+"U or O"
+],
+[
+"Pause",
+"Start",
+"Esc"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "plush-hill-beta",
+"title": "Plush Hill Beta",
+"line": "One winter, one dog, ten feet by ten.",
+"kinds": [
+"farm"
+],
+"size": 47939065,
+"v": "4b89add21c",
+"hero": "games/plush-hill-beta/art/hero.jpg",
+"shots": [
+"games/plush-hill-beta/art/shot1.jpg",
+"games/plush-hill-beta/art/shot2.jpg",
+"games/plush-hill-beta/art/shot3.jpg",
+"games/plush-hill-beta/art/shot4.jpg",
+"games/plush-hill-beta/art/shot5.jpg",
+"games/plush-hill-beta/art/shot6.jpg"
+],
+"controls": [
+[
+"Walk",
+"Left stick",
+"W A S D"
+],
+[
+"Look",
+"Right stick",
+"Mouse"
+],
+[
+"Do what the prompt says",
+"A, or X for the second one",
+"E, or R for the second one"
+],
+[
+"Use what you are holding",
+"RT",
+"Left click"
+],
+[
+"Look closer",
+"Hold LT",
+"Hold right click"
+],
+[
+"Run",
+"L3",
+"Hold Shift"
+],
+[
+"Jump",
+"A",
+"Space"
+],
+[
+"Crouch",
+"B",
+"C"
+],
+[
+"Change tool",
+"LB / RB",
+"1 to 0, or the wheel"
+],
+[
+"Paddle, pump or haul",
+"Left stick",
+"W, with A and D to turn"
+],
+[
+"Lantern",
+"R3",
+"F"
+],
+[
+"Torch in paw",
+"LB / RB",
+"G"
+],
+[
+"Building notebook",
+"In the pack",
+"N"
+],
+[
+"Whistle for Tick",
+"D-pad up",
+"Q"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "plush-valley",
+"title": "Plush Valley",
+"line": "A cozy farming story made of felt and thread.",
+"kinds": [
+"farm",
+"story"
+],
+"size": 1605343,
+"v": "5ce87f3c54",
+"hero": "games/plush-valley/art/hero.jpg",
+"shots": [
+"games/plush-valley/art/shot1.jpg"
+],
+"controls": [
+[
+"Move",
+"Left stick",
+"WASD or arrows"
+],
+[
+"Use a tool",
+"A",
+"Space or Z"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "plush-valley-4k",
+"title": "Plush Valley Remastered",
+"line": "The felt-and-thread farm made real: fur, grass, water and weather in 3D.",
+"kinds": [
+"farm"
+],
+"size": 38257787,
+"v": "cc9bf7f3a1",
+"hero": "games/plush-valley-4k/art/hero.jpg",
+"shots": [
+"games/plush-valley-4k/art/shot1.jpg",
+"games/plush-valley-4k/art/shot2.jpg",
+"games/plush-valley-4k/art/shot3.jpg",
+"games/plush-valley-4k/art/shot4.jpg",
+"games/plush-valley-4k/art/shot5.jpg",
+"games/plush-valley-4k/art/shot6.jpg"
+],
+"controls": [
+[
+"Move",
+"Left stick",
+"WASD or arrows"
+],
+[
+"Use a tool",
+"A",
+"Space or Z"
+],
+[
+"Talk, open, pick up",
+"A",
+"E or Enter"
+],
+[
+"Eat",
+"X",
+"F"
+],
+[
+"Change tool",
+"LB / RB",
+"Q / R or 1 to 0"
+],
+[
+"Run",
+"LT",
+"Shift"
+],
+[
+"Bag, craft, map",
+"Y",
+"Tab"
+],
+[
+"Change the camera",
+"",
+"B"
+],
+[
+"Closer or further",
+"",
+"V"
+],
+[
+"What should I do?",
+"",
+"H"
+],
+[
+"Pause",
+"Start",
+"Esc"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "plush-valley-beta",
+"title": "Plush Valley Beta",
+"line": "The felt-and-thread farm, relit: drifting clouds, a light for every place, Quick to 4K Ultra.",
+"kinds": [
+"farm"
+],
+"size": 42979101,
+"v": "bd367064a8",
+"hero": "games/plush-valley-beta/art/hero.jpg",
+"shots": [
+"games/plush-valley-beta/art/shot1.jpg",
+"games/plush-valley-beta/art/shot2.jpg",
+"games/plush-valley-beta/art/shot3.jpg",
+"games/plush-valley-beta/art/shot4.jpg",
+"games/plush-valley-beta/art/shot5.jpg",
+"games/plush-valley-beta/art/shot6.jpg"
+],
+"controls": [
+[
+"Move",
+"Left stick",
+"WASD or arrows"
+],
+[
+"Use a tool",
+"A",
+"Space or Z"
+],
+[
+"Talk, open, pick up",
+"A",
+"E or Enter"
+],
+[
+"Eat",
+"X",
+"F"
+],
+[
+"Change tool",
+"LB / RB",
+"Q / R or 1 to 0"
+],
+[
+"Run",
+"LT",
+"Shift"
+],
+[
+"Bag, craft, map",
+"Y",
+"Tab"
+],
+[
+"Change the camera",
+"",
+"B"
+],
+[
+"Closer or further",
+"",
+"V"
+],
+[
+"What should I do?",
+"",
+"H"
+],
+[
+"Pause",
+"Start",
+"Esc"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "plush-voltage",
+"title": "Plush Voltage",
+"line": "One teddy bear, an electric maze and a toy workshop full of stuffed animals gone haywire.",
+"kinds": [
+"shoot",
+"arcade"
+],
+"size": 10278641,
+"v": "55856d1ef2",
+"hero": "games/plush-voltage/art/hero.jpg",
+"shots": [
+"games/plush-voltage/art/shot1.jpg",
+"games/plush-voltage/art/shot2.jpg",
+"games/plush-voltage/art/shot3.jpg",
+"games/plush-voltage/art/shot4.jpg",
+"games/plush-voltage/art/shot5.jpg",
+"games/plush-voltage/art/shot6.jpg"
+],
+"controls": [
+[
+"Walk",
+"Left stick or D-pad",
+"W A S D or arrows"
+],
+[
+"Fire, standing still",
+"A, X, RB or RT",
+"Space, J or Z"
+],
+[
+"Aim and fire",
+"Right stick",
+"Fire with a direction held"
+],
+[
+"Pause",
+"Menu",
+"P or Esc"
+],
+[
+"Full screen",
+"",
+"F"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "plush-voltage-4k",
+"title": "Plush Voltage Remastered",
+"line": "The teddy bear and the live wire again, in 3D with three cameras.",
+"kinds": [
+"shoot",
+"arcade"
+],
+"size": 4312118,
+"v": "c82f99ba1b",
+"hero": "games/plush-voltage-4k/art/hero.jpg",
+"shots": [
+"games/plush-voltage-4k/art/shot1.jpg",
+"games/plush-voltage-4k/art/shot2.jpg",
+"games/plush-voltage-4k/art/shot3.jpg",
+"games/plush-voltage-4k/art/shot4.jpg",
+"games/plush-voltage-4k/art/shot5.jpg",
+"games/plush-voltage-4k/art/shot6.jpg"
+],
+"controls": [
+[
+"Walk",
+"Left stick or D-pad",
+"W A S D or arrows"
+],
+[
+"Fire, standing still",
+"A, X, RB or RT",
+"Space, J or Z"
+],
+[
+"Aim and fire",
+"Right stick",
+"Fire with a direction held"
+],
+[
+"Pause",
+"Menu",
+"P or Esc"
+],
+[
+"Full screen",
+"",
+"F"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "post-beta",
+"title": "Post Beta",
+"line": "The storybook role-playing adventure again, with five picture levels from Quick to 4K Ultra and a whistle that turns the cast and the world to plush.",
+"kinds": [
+"story"
+],
+"size": 339011098,
+"v": "41065d44ba",
+"hero": "games/post-beta/art/hero.jpg",
+"shots": [
+"games/post-beta/art/shot1.jpg",
+"games/post-beta/art/shot2.jpg",
+"games/post-beta/art/shot3.jpg",
+"games/post-beta/art/shot4.jpg",
+"games/post-beta/art/shot5.jpg",
+"games/post-beta/art/shot6.jpg"
+],
+"controls": [
+[
+"Move",
+"Left stick or D-pad",
+"W A S D or arrows"
+],
+[
+"Jump, confirm, time a hit",
+"A",
+"Space or Z"
+],
+[
+"Talk, open, go back",
+"B",
+"E, X or Enter"
+],
+[
+"Pause",
+"Start",
+"Esc or P"
+],
+[
+"Open the bag",
+"Y",
+"M or Tab"
+]
+],
+"switch": true,
+"also": []
+},
+{
+"id": "ridge-runner-nine",
+"title": "Ridge Runner Nine",
+"line": "Fly a rescue jet both ways over five valleys, shoot harvest drones and catch falling plush shepherds in mid-air.",
+"kinds": [
+"shoot",
+"drive"
+],
+"size": 1767502,
+"v": "a186d34da2",
+"hero": "games/ridge-runner-nine/art/hero.jpg",
+"shots": [
+"games/ridge-runner-nine/art/shot1.jpg",
+"games/ridge-runner-nine/art/shot2.jpg",
+"games/ridge-runner-nine/art/shot3.jpg",
+"games/ridge-runner-nine/art/shot4.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "seamrippers",
+"title": "Seamrippers",
+"line": "Nine plush games in one box: four on skateboards, three on snow, a downhill street race and a wrestling ring. Stuffed animals, giant places and a lot of loose stuffing.",
+"kinds": [
+"drive",
+"two"
+],
+"size": 31930718,
+"v": "72bfa03f2c",
+"hero": "games/seamrippers/art/hero.jpg",
+"shots": [
+"games/seamrippers/art/shot1.jpg",
+"games/seamrippers/art/shot2.jpg",
+"games/seamrippers/art/shot3.jpg",
+"games/seamrippers/art/shot4.jpg",
+"games/seamrippers/art/shot5.jpg",
+"games/seamrippers/art/shot6.jpg"
+],
+"controls": [
+[
+"Steer, push and brake",
+"Left stick or D-pad",
+"W A S D or arrows"
+],
+[
+"Ollie: hold, then let go",
+"A",
+"Space"
+],
+[
+"Flip trick, in the air",
+"X",
+"J or Z"
+],
+[
+"Grab, held in the air",
+"B",
+"K or X"
+],
+[
+"Grind, stall or wallride",
+"Y",
+"L or C"
+],
+[
+"Spin faster",
+"LB and RB",
+"Q and E"
+],
+[
+"Manual",
+"Up then down",
+"Up then down"
+],
+[
+"Blanket or umbrella, in the air (third and fourth games)",
+"Up and A, held",
+"Up and Space, held"
+],
+[
+"Revert, coming off a ramp (third and fourth games)",
+"LB or RB",
+"Q or E"
+],
+[
+"Cross over a ramp, or push off a wall",
+"A, in the air",
+"Space, in the air"
+],
+[
+"Hang from a line (fourth game)",
+"Y, held",
+"L or C, held"
+],
+[
+"Shove, on the ground (sixth, seventh and eighth games)",
+"B",
+"K or X"
+],
+[
+"Burst, on the ground (seventh and eighth games)",
+"X",
+"J or Z"
+],
+[
+"Look round",
+"Right stick",
+""
+]
+],
+"switch": false,
+"also": [
+"plush-bedlam-99"
+]
+},
+{
+"id": "seamrippers-beta",
+"title": "Seamrippers Beta",
+"line": "Nine plush games in one box: four on skateboards, three on snow, a downhill street race and a wrestling ring. Stuffed animals, giant places and a lot of loose stuffing.",
+"kinds": [
+"drive",
+"two"
+],
+"size": 30669841,
+"v": "9bb03e9aef",
+"hero": "games/seamrippers-beta/art/hero.jpg",
+"shots": [
+"games/seamrippers-beta/art/shot1.jpg",
+"games/seamrippers-beta/art/shot2.jpg",
+"games/seamrippers-beta/art/shot3.jpg",
+"games/seamrippers-beta/art/shot4.jpg",
+"games/seamrippers-beta/art/shot5.jpg",
+"games/seamrippers-beta/art/shot6.jpg"
+],
+"controls": [
+[
+"Steer, push and brake",
+"Left stick or D-pad",
+"W A S D or arrows"
+],
+[
+"Ollie: hold, then let go",
+"A",
+"Space"
+],
+[
+"Flip trick, in the air",
+"X",
+"J or Z"
+],
+[
+"Grab, held in the air",
+"B",
+"K or X"
+],
+[
+"Grind, stall or wallride",
+"Y",
+"L or C"
+],
+[
+"Spin faster",
+"LB and RB",
+"Q and E"
+],
+[
+"Manual",
+"Up then down",
+"Up then down"
+],
+[
+"Blanket or umbrella, in the air (third and fourth games)",
+"Up and A, held",
+"Up and Space, held"
+],
+[
+"Revert, coming off a ramp (third and fourth games)",
+"LB or RB",
+"Q or E"
+],
+[
+"Cross over a ramp, or push off a wall",
+"A, in the air",
+"Space, in the air"
+],
+[
+"Hang from a line (fourth game)",
+"Y, held",
+"L or C, held"
+],
+[
+"Shove, on the ground (sixth, seventh and eighth games)",
+"B",
+"K or X"
+],
+[
+"Burst, on the ground (seventh and eighth games)",
+"X",
+"J or Z"
+],
+[
+"Look round",
+"Right stick",
+""
+]
+],
+"switch": false,
+"also": [
+"plush-bedlam-beta"
+]
+},
+{
+"id": "seedship-meridian",
+"title": "Seedship Meridian",
+"line": "Guard a flying seed cabinet, then land, lower a basket on its cable, and bring strange plush animals home two by two.",
+"kinds": [
+"shoot",
+"arcade"
+],
+"size": 50517183,
+"v": "effb4bb489",
+"hero": "games/seedship-meridian/art/hero.jpg",
+"shots": [
+"games/seedship-meridian/art/shot1.jpg",
+"games/seedship-meridian/art/shot2.jpg",
+"games/seedship-meridian/art/shot3.jpg",
+"games/seedship-meridian/art/shot4.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "six-lantern-towns",
+"title": "Six Lantern Towns",
+"line": "Aim bursts from three bases to save six lantern towns from a meteor storm, with a plush fox, five places and five bosses.",
+"kinds": [
+"shoot",
+"arcade"
+],
+"size": 45831015,
+"v": "29c550d7a5",
+"hero": "games/six-lantern-towns/art/hero.jpg",
+"shots": [
+"games/six-lantern-towns/art/shot1.jpg",
+"games/six-lantern-towns/art/shot2.jpg",
+"games/six-lantern-towns/art/shot3.jpg",
+"games/six-lantern-towns/art/shot4.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "souffle-tower",
+"title": "Soufflé Tower",
+"line": "Slide a wobbling stack of dishes under flaming soufflés while a furious plush chef throws them off a clock tower.",
+"kinds": [
+"arcade",
+"two"
+],
+"size": 37461488,
+"v": "955ff4db28",
+"hero": "games/souffle-tower/art/hero.jpg",
+"shots": [
+"games/souffle-tower/art/shot1.jpg",
+"games/souffle-tower/art/shot2.jpg",
+"games/souffle-tower/art/shot3.jpg",
+"games/souffle-tower/art/shot4.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "stuffing-showdown",
+"title": "Stuffing Showdown",
+"line": "Plush toys brawl in 109 realistic 3D kitchens and stranger places.",
+"kinds": [
+"arcade",
+"fight",
+"two"
+],
+"size": 69828617,
+"v": "8c45ef3044",
+"hero": "games/stuffing-showdown/art/hero.jpg",
+"shots": [
+"games/stuffing-showdown/art/shot1.jpg",
+"games/stuffing-showdown/art/shot2.jpg",
+"games/stuffing-showdown/art/shot3.jpg",
+"games/stuffing-showdown/art/shot4.jpg",
+"games/stuffing-showdown/art/shot5.jpg",
+"games/stuffing-showdown/art/shot6.jpg"
+],
+"controls": [
+[
+"Move",
+"Left stick or D-pad",
+"WASD or arrows"
+],
+[
+"Bonk",
+"A",
+"Space"
+],
+[
+"Dash",
+"X or RT",
+"K or Shift"
+],
+[
+"Grab and throw",
+"B",
+"L or E"
+],
+[
+"Special move",
+"Y or LT",
+"Q"
+],
+[
+"Taunt",
+"LB or RB",
+"T"
+],
+[
+"Pause",
+"Start",
+"Esc"
+],
+[
+"Sound on or off",
+"",
+"M"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "stuffing-showdown-beta",
+"title": "Stuffing Showdown Beta",
+"line": "The kitchen brawl again: plush toys fight it out, remade as a Beta.",
+"kinds": [
+"arcade",
+"fight",
+"two"
+],
+"size": 92098321,
+"v": "1f484c06d4",
+"hero": null,
+"shots": [],
+"controls": [
+[
+"Move",
+"Left stick or D-pad",
+"WASD or arrows"
+],
+[
+"Bonk",
+"A",
+"Space"
+],
+[
+"Dash",
+"X or RT",
+"K or Shift"
+],
+[
+"Grab and throw",
+"B",
+"L or E"
+],
+[
+"Special move",
+"Y or LT",
+"Q"
+],
+[
+"Taunt",
+"LB or RB",
+"T"
+],
+[
+"Pause",
+"Start",
+"Esc"
+],
+[
+"Sound on or off",
+"",
+"M"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "sunless-atlas",
+"title": "Sunless Atlas",
+"line": "Map one giant sunken cavern with Rhea the plush pony and her dog Moss: 36 charts, five bosses, chases, time trials and a mirrored Second Survey. The line always reels you home.",
+"kinds": [
+"jump"
+],
+"size": 59078142,
+"v": "f6670ddf97",
+"hero": "games/sunless-atlas/art/hero.jpg",
+"shots": [
+"games/sunless-atlas/art/shot1.jpg",
+"games/sunless-atlas/art/shot2.jpg",
+"games/sunless-atlas/art/shot3.jpg",
+"games/sunless-atlas/art/shot4.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "the-quiet-crown",
+"title": "The Quiet Crown",
+"line": "Carry a stolen crown home, one thing at a time, as a deaf plush hare who feels footsteps through the ground: 56 rooms, five tools, six bosses and a crane that steals what you put down.",
+"kinds": [
+"story"
+],
+"size": 70402009,
+"v": "3bcb31ac55",
+"hero": "games/the-quiet-crown/art/hero.jpg",
+"shots": [
+"games/the-quiet-crown/art/shot1.jpg",
+"games/the-quiet-crown/art/shot2.jpg",
+"games/the-quiet-crown/art/shot3.jpg",
+"games/the-quiet-crown/art/shot4.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "threadbare",
+"title": "Threadbare",
+"line": "A lost rag rabbit climbs through the strange kingdoms under a house, one stitch at a time.",
+"kinds": [
+"jump"
+],
+"size": 59461938,
+"v": "4c66b9a9a7",
+"hero": "games/threadbare/art/hero.jpg",
+"shots": [
+"games/threadbare/art/shot1.jpg",
+"games/threadbare/art/shot2.jpg",
+"games/threadbare/art/shot3.jpg"
+],
+"controls": [
+[
+"Move",
+"Left stick",
+"W A S D"
+],
+[
+"Jump",
+"A",
+"Space"
+],
+[
+"Slide, dash",
+"",
+"S, Shift"
+],
+[
+"Use",
+"",
+"E"
+],
+[
+"Toss",
+"",
+"F"
+],
+[
+"Mend",
+"",
+"H"
+],
+[
+"Pause",
+"Start",
+"Esc"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "threadbare-4k",
+"title": "Threadbare Remastered",
+"line": "The lost rag rabbit climbs the house of thirty hidden kingdoms again, in 3D.",
+"kinds": [
+"jump"
+],
+"size": 63153876,
+"v": "54d795b406",
+"hero": "games/threadbare-4k/art/hero.jpg",
+"shots": [
+"games/threadbare-4k/art/shot1.jpg",
+"games/threadbare-4k/art/shot2.jpg",
+"games/threadbare-4k/art/shot3.jpg",
+"games/threadbare-4k/art/shot4.jpg",
+"games/threadbare-4k/art/shot5.jpg",
+"games/threadbare-4k/art/shot6.jpg"
+],
+"controls": [
+[
+"Move",
+"Left stick",
+"W A S D"
+],
+[
+"Jump",
+"A",
+"Space"
+],
+[
+"Slide, dash",
+"",
+"S, Shift"
+],
+[
+"Use",
+"",
+"E"
+],
+[
+"Toss",
+"",
+"F"
+],
+[
+"Mend",
+"",
+"H"
+],
+[
+"Pause",
+"Start",
+"Esc"
+]
+],
+"switch": false,
+"also": [
+"threadbare"
+]
+},
+{
+"id": "time-served-remastered",
+"title": "Time Served Remastered",
+"line": "Time Served in realistic 3D: the courtroom, the cell and the yard, as a prisoner or as an officer.",
+"kinds": [
+"farm"
+],
+"size": 56288008,
+"v": "32df662209",
+"hero": "games/time-served-remastered/art/hero.jpg",
+"shots": [
+"games/time-served-remastered/art/shot1.jpg",
+"games/time-served-remastered/art/shot2.jpg",
+"games/time-served-remastered/art/shot3.jpg",
+"games/time-served-remastered/art/shot4.jpg",
+"games/time-served-remastered/art/shot5.jpg"
+],
+"controls": [
+[
+"Move",
+"Left stick",
+"W A S D"
+],
+[
+"Look",
+"Right stick",
+"Mouse or arrows"
+],
+[
+"Interact",
+"A",
+"E"
+],
+[
+"Sprint, crouch",
+"RT, LT",
+"Shift, X"
+],
+[
+"Change camera",
+"LB, RB",
+"V, [ and ]"
+],
+[
+"Go to a place",
+"",
+"Y"
+],
+[
+"Pause time",
+"",
+"Space"
+],
+[
+"Faster, slower",
+"D-pad",
+"+ and -"
+],
+[
+"Emotes, photo mode",
+"LT with a face button",
+"F4, F8"
+]
+],
+"switch": true,
+"also": []
+},
+{
+"id": "time-served-remastered-beta",
+"title": "Time Served Remastered Beta",
+"line": "Stand trial, do the time and get out, in a prison full of stuffed animals.",
+"kinds": [
+"farm"
+],
+"size": 56929876,
+"v": "f0ddfe7679",
+"hero": "games/time-served-remastered-beta/art/hero.jpg",
+"shots": [
+"games/time-served-remastered-beta/art/shot1.jpg",
+"games/time-served-remastered-beta/art/shot2.jpg",
+"games/time-served-remastered-beta/art/shot3.jpg",
+"games/time-served-remastered-beta/art/shot4.jpg",
+"games/time-served-remastered-beta/art/shot5.jpg"
+],
+"controls": [
+[
+"Move",
+"Left stick",
+"W A S D"
+],
+[
+"Look",
+"Right stick",
+"Mouse or arrows"
+],
+[
+"Interact",
+"A",
+"E"
+],
+[
+"Sprint, crouch",
+"RT, LT",
+"Shift, X"
+],
+[
+"Change camera",
+"LB, RB",
+"V, [ and ]"
+],
+[
+"Go to a place",
+"",
+"Y"
+],
+[
+"Pause time",
+"",
+"Space"
+],
+[
+"Faster, slower",
+"D-pad",
+"+ and -"
+],
+[
+"Emotes, photo mode",
+"LT with a face button",
+"F4, F8"
+]
+],
+"switch": false,
+"also": []
+},
+{
+"id": "volcano-resort",
+"title": "Volcano Resort",
+"line": "Five plush zoo animals climb a volcano resort to free their keepers: 40 levels, 8 bonus levels and 8 bosses in eight places.",
+"kinds": [
+"jump"
+],
+"size": 156407115,
+"v": "5c38186a4e",
+"hero": "games/volcano-resort/art/hero.jpg",
+"shots": [
+"games/volcano-resort/art/shot1.jpg",
+"games/volcano-resort/art/shot2.jpg",
+"games/volcano-resort/art/shot3.jpg",
+"games/volcano-resort/art/shot4.jpg",
+"games/volcano-resort/art/shot5.jpg",
+"games/volcano-resort/art/shot6.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "volcano-ring-1974",
+"title": "Volcano Ring 1974",
+"line": "Race a home-built car round a live volcano as a plush hare: 16 tracks in five places, 12 cars, five cups with a story, ghosts, two players and roads that change on the last lap.",
+"kinds": [
+"drive"
+],
+"size": 75652623,
+"v": "e46880055c",
+"hero": "games/volcano-ring-1974/art/hero.jpg",
+"shots": [
+"games/volcano-ring-1974/art/shot1.jpg",
+"games/volcano-ring-1974/art/shot2.jpg",
+"games/volcano-ring-1974/art/shot3.jpg",
+"games/volcano-ring-1974/art/shot4.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+},
+{
+"id": "workbench-war",
+"title": "Workbench War",
+"line": "Homemade remote-control tanks and biplanes duel across a real workshop bench: 30 two-minute battles in five places, plush drivers, two bosses, a cat, and split screen for two. Loser sweeps the floor.",
+"kinds": [
+"shoot",
+"two"
+],
+"size": 146997289,
+"v": "b32d763caf",
+"hero": "games/workbench-war/art/hero.jpg",
+"shots": [
+"games/workbench-war/art/shot1.jpg",
+"games/workbench-war/art/shot2.jpg",
+"games/workbench-war/art/shot3.jpg",
+"games/workbench-war/art/shot4.jpg",
+"games/workbench-war/art/shot5.jpg"
+],
+"controls": [],
+"switch": false,
+"also": []
+}
+]

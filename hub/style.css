@@ -1,0 +1,63 @@
+@font-face{font-family:Gluten;font-weight:800;font-display:swap;src:url(fonts/gluten-800.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:700;font-display:swap;src:url(fonts/nunito-700.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:800;font-display:swap;src:url(fonts/nunito-800.woff2) format("woff2")}
+:root{--coral:#e8574a;--plum:#4b2f45;--ink:#33283f;--thread:#c4776a;--leaf:#2f7d5b;--linen:#fff3dc;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:700 17px/1.45 Nunito,"Trebuchet MS",sans-serif;color:var(--ink);background:#5c3f36 url(art/table.webp) center/cover fixed}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:4px solid var(--coral);outline-offset:3px}
+[hidden]{display:none!important}
+/* a piece of linen cut with pinking shears, with a running stitch inside the edge */
+.patch{filter:drop-shadow(0 7px 9px rgba(40,20,20,.42))}
+.patch>.in{--t:9px;background:var(--linen) url(art/linen.webp);padding:26px 30px;position:relative;
+ --m:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) top/var(--t) 51% repeat-x,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/var(--t) 51% repeat-x;
+ -webkit-mask:var(--m);mask:var(--m)}
+.patch>.in::after{content:"";position:absolute;inset:11px 8px;border:3px dashed var(--thread);border-radius:7px;pointer-events:none}
+.valley{position:relative;min-height:min(74vh,720px);padding:max(26px,env(safe-area-inset-top)) clamp(16px,4vw,64px) 54px;display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:flex-start;background:url(art/valley.jpg) 50% 72%/cover}
+.valley::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:14px;background:conic-gradient(from -45deg at bottom,#0000,#fff3dc 1deg 89deg,#0000 90deg) bottom/22px 14px repeat-x}
+.title{transform:rotate(-2.6deg);margin:10px 0 0;max-width:100%}
+.title .in{padding:30px clamp(30px,5vw,70px) 26px;text-align:center}
+h1{margin:0;font:800 clamp(88px,13vw,190px)/.86 Gluten,cursive;color:var(--coral);letter-spacing:.01em;-webkit-text-stroke:.085em var(--plum);paint-order:stroke fill;text-shadow:0 .035em 0 var(--plum),0 .06em .05em rgba(75,47,69,.35)}
+.title p{margin:14px 0 0;font-weight:800;font-size:clamp(17px,1.7vw,24px);color:#3c3566}
+.menu{width:min(330px,100%)}.menu .in{padding:28px 24px}
+.menu button{display:block;width:100%;text-align:left;padding:12px 14px;font-weight:800;font-size:19px;border-bottom:2px solid rgba(196,119,106,.32);border-radius:6px}
+.menu button:last-child{border-bottom-color:transparent}
+.menu button:hover,.menu button:focus-visible{background:#fffaf0;outline:3px solid var(--coral);outline-offset:-2px}
+.by{position:absolute;left:clamp(16px,4vw,64px);bottom:16px;margin:0;color:#fff;font-size:14px;text-shadow:0 1px 4px #000}
+main{padding:34px clamp(16px,4vw,64px) 80px;background:var(--linen) url(art/linen.webp)}
+.tools{display:flex;flex-wrap:wrap;gap:18px 26px;align-items:end;margin-bottom:26px}
+.find span{display:block;margin-bottom:4px}.find input{width:min(300px,80vw);padding:10px 14px;border:3px dashed var(--thread);border-radius:9px;background:#fffdf6}
+.kinds{display:flex;flex-wrap:wrap;gap:8px}
+.kinds button{padding:9px 15px;border-radius:8px;background:#f3ddb9;font-weight:800}
+.kinds button[aria-pressed=true]{background:var(--coral);color:#fff;outline:2px dashed #ffe6c4;outline-offset:-6px;background:#c93f34}
+.kinds button:focus-visible{outline:4px solid var(--plum);outline-offset:2px}
+.note{margin:0 0 24px;padding:12px 18px;background:#dff0dc;border:3px dashed var(--leaf);border-radius:9px;max-width:78ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:30px 24px}
+.toy{position:relative;display:block;padding:0;text-align:left;width:100%}
+.toy .pic{display:block;position:relative;border-radius:14px;padding:9px;background:var(--c);box-shadow:0 5px 0 rgba(75,47,69,.28),0 9px 14px rgba(75,47,69,.25)}
+.toy .pic::after{content:"";position:absolute;inset:4px;border:2.5px dashed #fff6e2;border-radius:11px}
+.toy img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:8px;background:#e6cfa8}
+.toy b{display:block;margin-top:11px;font-weight:800;line-height:1.2}
+.toy:hover .pic,.toy:focus-visible .pic{transform:translateY(-3px)}
+.toy:focus-visible{outline:none}.toy:focus-visible .pic{outline:5px solid var(--coral);outline-offset:3px}
+/* a saved game has a button sewn on */
+.toy.kept .pic::before,.key::before{content:"";position:absolute;z-index:2;right:-9px;top:-9px;width:46px;height:46px;border-radius:50%;box-shadow:0 3px 5px rgba(0,0,0,.4),inset 0 0 0 5px #2b8a63,inset 0 3px 7px 5px rgba(255,255,255,.4);
+ background:radial-gradient(circle 4px at 37% 37%,#123d2b 90%,#0000),radial-gradient(circle 4px at 63% 37%,#123d2b 90%,#0000),radial-gradient(circle 4px at 37% 63%,#123d2b 90%,#0000),radial-gradient(circle 4px at 63% 63%,#123d2b 90%,#0000),#3aa677}
+.none{font-size:20px}
+dialog{border:0;padding:0;background:none;width:min(940px,calc(100vw - 20px));max-height:calc(100dvh - 20px);overflow:auto;color:inherit}
+dialog::backdrop{background:rgba(45,24,30,.66)}
+#body{padding:34px 34px 32px}
+#body h2{margin:16px 0 4px;font:800 clamp(30px,4.4vw,50px)/1 Gluten,cursive;color:var(--coral);-webkit-text-stroke:.09em var(--plum);paint-order:stroke fill}
+#body p{margin:8px 0;max-width:68ch}
+.shots{display:grid;grid-auto-flow:column;grid-auto-columns:min(100%,560px);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:10px}
+.shots img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;scroll-snap-align:start;display:block;background:#e6cfa8}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}
+.go a,.go button{display:inline-block;padding:13px 24px;border-radius:9px;font-weight:800;text-decoration:none;color:var(--ink);background:#f3ddb9;outline:2px dashed var(--thread);outline-offset:-6px}
+.go a.play{background:#c93f34;color:#fff;outline-color:#ffe0c0;font-size:21px}
+.go a:focus-visible,.go button:focus-visible{outline:4px solid var(--plum);outline-offset:3px}
+.bar{height:18px;border-radius:9px;background:#ead2a6;overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;width:0;background:repeating-linear-gradient(90deg,#3aa677 0 16px,#fff0 16px 22px)}
+table{border-collapse:collapse;width:100%;font-size:15.5px}td,th{padding:6px 10px 6px 0;text-align:left;border-bottom:2px dotted rgba(196,119,106,.5);vertical-align:top}
+#body ol{padding-left:1.3em;max-width:68ch}#body li{margin:7px 0}
+@media (max-width:640px){.valley{min-height:0;padding-bottom:210px}.grid{grid-template-columns:repeat(2,1fr);gap:24px 16px}#body{padding:30px 22px}.title{margin-inline:auto}.menu{margin-inline:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
