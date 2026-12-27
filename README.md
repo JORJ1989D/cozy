@@ -33,6 +33,6 @@ The stitched look is in `games/shared/cozy.js`. It draws the lit surfaces of the
 ## What is where
 
 - `index.html`, `hub/` and `sw.js` are the hub. `hub/games.json` is its list, and `hub/files/` lists every file each game needs.
-- `games/` holds the games, copied from JORJ1989F02 to JORJ1989F29. Files used only to build them were left behind.
-- `games/dead-mile-beta/` has a new cast in the Seamrippers style. `Dead Mile Beta` in JORJ1989F18 still has the first one.
+- `games/` holds the games, copied from JORJ1989F02 to JORJ1989F29. Most files used only to build them were left behind.
+- `games/dead-mile-beta/` has a new cast in the Seamrippers style, made by its `tools/seam.mjs`. Dead Mile Beta in JORJ1989F18 still has the first one.
 - Each game's credits and licences are in its folder.

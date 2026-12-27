@@ -71,8 +71,8 @@
 "kinds": [
 "arcade"
 ],
-"size": 22180721,
-"v": "19585a9a47",
+"size": 22434343,
+"v": "7c4d602b85",
 "hero": "games/amberdeep/art/hero.jpg",
 "shots": [
 "games/amberdeep/art/shot1.jpg",
@@ -91,8 +91,8 @@
 "kinds": [
 "arcade"
 ],
-"size": 37411294,
-"v": "e81689bb49",
+"size": 37688212,
+"v": "a15f6a1cc3",
 "hero": "games/amberdeep-beta/art/hero.jpg",
 "shots": [
 "games/amberdeep-beta/art/shot1.jpg",
@@ -336,8 +336,8 @@
 "kinds": [
 "shoot"
 ],
-"size": 23327910,
-"v": "a2d37eec35",
+"size": 23404170,
+"v": "547ae8e614",
 "hero": "games/dead-mile-beta/art/hero.jpg",
 "shots": [
 "games/dead-mile-beta/art/shot1.jpg",
@@ -583,8 +583,8 @@
 "arcade",
 "two"
 ],
-"size": 54110571,
-"v": "db2e3db79f",
+"size": 54358466,
+"v": "84262c6f37",
 "hero": "games/goose-gate/art/hero.jpg",
 "shots": [
 "games/goose-gate/art/shot1.jpg",
@@ -688,8 +688,8 @@
 "shoot",
 "arcade"
 ],
-"size": 37867950,
-"v": "28e9465510",
+"size": 38148430,
+"v": "8e50e02a52",
 "hero": "games/icebreaker-drift/art/hero.jpg",
 "shots": [
 "games/icebreaker-drift/art/shot1.jpg",
@@ -709,8 +709,8 @@
 "arcade",
 "jump"
 ],
-"size": 49456520,
-"v": "e284b0cc88",
+"size": 49702105,
+"v": "af0f68acde",
 "hero": "games/ironbeam-rescue/art/hero.jpg",
 "shots": [
 "games/ironbeam-rescue/art/shot1.jpg",
@@ -989,8 +989,8 @@
 "arcade",
 "drive"
 ],
-"size": 24090716,
-"v": "1681d7b1b0",
+"size": 24317276,
+"v": "03a487892a",
 "hero": "games/lightning-rod/art/hero.jpg",
 "shots": [
 "games/lightning-rod/art/shot1.jpg",
